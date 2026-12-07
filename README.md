@@ -160,7 +160,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/AkshatKardak/Schematic">
+      <a href="https://schemora.netlify.app/">
         <img src="Images/Schematic.png" width="340" height="200" alt="Schematic Preview" />
       </a>
       <br/><br/>
@@ -176,6 +176,7 @@
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
       </p>
       <a href="https://github.com/AkshatKardak/Schematic"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
+      <a href="https://schemora.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://paisamind.netlify.app/">
