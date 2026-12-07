@@ -40,7 +40,7 @@
 <table>
   <tr><td><strong>Focus</strong></td><td>Full-stack engineering · Mern Stack Engineering</td></tr>
   <tr><td><strong>Daily stack</strong></td><td>React.js · FastAPI · Python · Node.js · MongoDB</td></tr>
-  <tr><td><strong>Shipped</strong></td><td>ThermaGrid · SerpoAI · NagarWatch · RentRide · PaisaMind · UnitedImpact</td></tr>
+  <tr><td><strong>Shipped</strong></td><td>ThermaGrid · SerpoAI · NagarWatch · RentRide · PaisaMind · Schematic</td></tr>
   <tr><td><strong>Based in</strong></td><td>Mumbai, India</td></tr>
   <tr><td><strong>Open to</strong></td><td>Internships and full-time developer roles</td></tr>
 </table>
@@ -160,22 +160,22 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://unitedimpact-app.netlify.app/">
-        <img src="Images/United.png" width="340" height="200" alt="UnitedImpact Preview" />
+      <a href="https://github.com/AkshatKardak/Schematic">
+        <img src="Images/Schematic.png" width="340" height="200" alt="Schematic Preview" />
       </a>
       <br/><br/>
-      <strong>UnitedImpact – NGO & Donor Platform</strong>
+      <strong>Schematic – 3D System Explainers</strong>
       <br/><br/>
-      <p align="left">Built a donation platform connecting NGOs with donors through transparent campaigns and secure online contributions. Features live campaign tracking, location-based NGO discovery, Razorpay integration, volunteer management, real-time geo-mapping, and an admin dashboard for campaign monitoring.</p>
+      <p align="left">Built a deterministic 3D architecture explainer that turns a one-sentence description, API spec, database schema, or flowchart into an interactive 3D component graph with zero AI layout guessing. Features exact SPOF detection via articulation points and dominators, a live kill-switch that renders downstream breakage on the shared editor-and-viewer scene graph, and a deterministic story planner.</p>
       <p align="left">
         <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Razorpay-02042B?style=flat&logo=razorpay&logoColor=3395FF" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
       </p>
-      <a href="https://github.com/AkshatKardak/UnitedImpact"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
-      <a href="https://unitedimpact-app.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+      <a href="https://github.com/AkshatKardak/Schematic"><img src="https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github" /></a>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://paisamind.netlify.app/">
